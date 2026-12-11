@@ -125,123 +125,123 @@ let package = Package(
     ),
     .binaryTarget(
       name: "_AppCheckCore",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_AppCheckCore.xcframework.zip",
-      checksum: "870243b8f24ec28f34ba037fca4e5e7a3b8238936f0ff04df1a7ecf4a77f1260"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_AppCheckCore.xcframework.zip",
+      checksum: "19f5a2060c41dcf599854106e284f03781bf69418e91666655a183fb83336f9a"
     ),
     .binaryTarget(
       name: "_FBLPromises",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FBLPromises.xcframework.zip",
-      checksum: "3805bb9b2aa8e4da288bc84bc16f76bb66de9fcf545fa773d42d02c4fe7f4190"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FBLPromises.xcframework.zip",
+      checksum: "0d1074e117018757ff074d5e484c6c13933685c7ec7185c8161b472a410ef3d7"
     ),
     .binaryTarget(
       name: "_FirebaseABTesting",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseABTesting.xcframework.zip",
-      checksum: "0301221e4d1f21146a6e6a2072ab3ec9feeb0094b50f4ade4865444d9f15d7a1"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseABTesting.xcframework.zip",
+      checksum: "60d008aa2f360c1b550ba36acd6a8f0e7fb0b447ec058d1cabd1e795dba19112"
     ),
     .binaryTarget(
       name: "_FirebaseAnalytics",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseAnalytics.xcframework.zip",
-      checksum: "a941a8416318c0e395864094d1f23991b059f7f027ca2e1739df58df05c84a02"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseAnalytics.xcframework.zip",
+      checksum: "a66bbe1b3dff8308ce0d9f7f77f27a9cf01d925bff41a9c20db593f6add45eba"
     ),
     .binaryTarget(
       name: "_FirebaseAppCheck",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseAppCheck.xcframework.zip",
-      checksum: "913fab6bd9c8d44c86743633bc15da1333544583658d6a49f72ee5f82254ae8a"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseAppCheck.xcframework.zip",
+      checksum: "bbfbdda737ed8d6c3886dd2e3515fc70066a3383a0d0cdb135a2e3e5c778226e"
     ),
     .binaryTarget(
       name: "_FirebaseAppCheckInterop",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseAppCheckInterop.xcframework.zip",
-      checksum: "35a4c6c98dd5110c1dcfe4c0beccdc077df7a0ae0aae4c569e01551c0f641b4b"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseAppCheckInterop.xcframework.zip",
+      checksum: "bee4ae39c76668e278cb2d57bf7f0c742fa0f1b022c9d1a1d37086f8d138d956"
     ),
     .binaryTarget(
       name: "_FirebaseCore",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseCore.xcframework.zip",
-      checksum: "7b74e3526b2ee518188383d0ef237d7990f194f6e6d0b7ba95b513c4094f7356"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseCore.xcframework.zip",
+      checksum: "8aa6b6634d089a1f121570f53afe191b9306caf6b859bfe5ded82665c3897a6c"
     ),
     .binaryTarget(
       name: "_FirebaseCoreExtension",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseCoreExtension.xcframework.zip",
-      checksum: "0a3ee9851cf7a6eb30540f7a064bfd78157529e9a4bce1557b76214b3ca002b8"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseCoreExtension.xcframework.zip",
+      checksum: "526d485fa1129badbe0a5d8db35e448bba0495ffa1eb63b9040e4165bf8fb59a"
     ),
     .binaryTarget(
       name: "_FirebaseCoreInternal",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseCoreInternal.xcframework.zip",
-      checksum: "8c152c95f8550ca0dc47713232feb804641e06f3e24ec024410f3ceea64ff2d5"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseCoreInternal.xcframework.zip",
+      checksum: "0b448e30f1647a2eeacb0bd12eff413ffbd89ec92dcdc21179679a83957dc65f"
     ),
     .binaryTarget(
       name: "_FirebaseCrashlytics",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseCrashlytics.xcframework.zip",
-      checksum: "57a89fefb1707dcec505b451131d70855f4119eace30b8d1d98544134e0bd9ee"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseCrashlytics.xcframework.zip",
+      checksum: "26773c830f1f82b4a7370a99be98b3db5f1e7d821b04228e55b934221841c78e"
     ),
     .binaryTarget(
       name: "_FirebaseInstallations",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseInstallations.xcframework.zip",
-      checksum: "37519864b9eefaa7ce462e8d1e295129c49bbbb26ea2040bb8d870e89e7aff83"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseInstallations.xcframework.zip",
+      checksum: "bdf11de891207f957f489565c683e70b1f268ac880a42c7d092cbf22a8b6c59e"
     ),
     .binaryTarget(
       name: "_FirebaseMessaging",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseMessaging.xcframework.zip",
-      checksum: "fa6a0a55fdc27aedaba74ad0ffcef3e402d918c030e7d26301c2426c019f187a"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseMessaging.xcframework.zip",
+      checksum: "358ccc94e49f362b7ec6ca5fa8b4de0dddafd79e5a75dfedb23c423f2d312270"
     ),
     .binaryTarget(
       name: "_FirebasePerformance",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebasePerformance.xcframework.zip",
-      checksum: "c2fc7170d3109a9fb5f79074a0dde08f14c78b00653d6624720cf2d5b7911073"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebasePerformance.xcframework.zip",
+      checksum: "7b1089e6535f0f4eb3320c63d074deea581610e5ae646e050e4df89c4137d393"
     ),
     .binaryTarget(
       name: "_FirebaseRemoteConfig",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseRemoteConfig.xcframework.zip",
-      checksum: "62f422a3794c35e71f9fa2ba823b75c3e08f8f8741b5ac9265933f7fc26c5489"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseRemoteConfig.xcframework.zip",
+      checksum: "14c4e0f059e6873f3e1e50bd0a6d0294272ee00f29bd4a3d0f9a742df5a681c4"
     ),
     .binaryTarget(
       name: "_FirebaseRemoteConfigInterop",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseRemoteConfigInterop.xcframework.zip",
-      checksum: "8c34b88ae20b48ff5a5011a57db069b44809d14255ade880cbeae4627cb4bf10"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseRemoteConfigInterop.xcframework.zip",
+      checksum: "64b88d2568d1639f437c587a413c118d763d34415ff645211314b58841082cca"
     ),
     .binaryTarget(
       name: "_FirebaseSessions",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseSessions.xcframework.zip",
-      checksum: "66e6bdb25cc4d89c08d9a190f874950cc12c516225df0578f2eb4a97e3647775"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseSessions.xcframework.zip",
+      checksum: "c0b166090aa7e8c19aea91105d6496cd15edc2e85cebddf9a68feacfb0d0dd30"
     ),
     .binaryTarget(
       name: "_FirebaseSharedSwift",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_FirebaseSharedSwift.xcframework.zip",
-      checksum: "4ef622f0439ad61f620ceffd594ad64b27d54c6fde598aa3b42dcbd47f4174ac"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_FirebaseSharedSwift.xcframework.zip",
+      checksum: "d4ef7147ddb09f69d7d693252496ad9009d349b33141784a3090caacad2eaeaa"
     ),
     .binaryTarget(
       name: "_GoogleAdsOnDeviceConversion",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_GoogleAdsOnDeviceConversion.xcframework.zip",
-      checksum: "fd8b7fc1525bcf19c1894b844afdfe4dba236195fd2dd0417764d1ae088eb1e9"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_GoogleAdsOnDeviceConversion.xcframework.zip",
+      checksum: "8b9583f1fa4d8ddf0efb4af7d11af7cdae3f9d96043a59714c2035f05d432be0"
     ),
     .binaryTarget(
       name: "_GoogleAppMeasurement",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_GoogleAppMeasurement.xcframework.zip",
-      checksum: "1a37d736a4af59e7de69fc37c82484a60bcdbd8476d45b59afdb31551e72c46a"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_GoogleAppMeasurement.xcframework.zip",
+      checksum: "9ca43cb5b80cb8bf8a42d8ead6339cfd5ac89d3dd209260f3318b38e36b8e175"
     ),
     .binaryTarget(
       name: "_GoogleAppMeasurementIdentitySupport",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_GoogleAppMeasurementIdentitySupport.xcframework.zip",
-      checksum: "df00aa3a53ba7896eb703e0ccf7767aad546ce0339c8d59cef85399fd2477184"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_GoogleAppMeasurementIdentitySupport.xcframework.zip",
+      checksum: "9c4d91279a713de5c2cba7c229ccfb1c90215864f8aad0d70d3b76b9973dd5d5"
     ),
     .binaryTarget(
       name: "_GoogleDataTransport",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_GoogleDataTransport.xcframework.zip",
-      checksum: "9bca16f0dad107e998c8677a08e6cbb6de858dc5c444e3ee4754cc60eb24dc81"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_GoogleDataTransport.xcframework.zip",
+      checksum: "2fcc47b665f3270b32af0a020f66d528dba320e7931dcee93c9ec5a1ab309a8c"
     ),
     .binaryTarget(
       name: "_GoogleUtilities",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_GoogleUtilities.xcframework.zip",
-      checksum: "d25ea23e4e36972d9ccb520bbc55b56e29ca1f832819f648ab2a4bc2a60a0aab"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_GoogleUtilities.xcframework.zip",
+      checksum: "cb5ab2ba4bcb27a34b5c0e8ee7b021798835fc22f50e972e9a8c7c11fffa8214"
     ),
     .binaryTarget(
       name: "_nanopb",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_nanopb.xcframework.zip",
-      checksum: "18eb18d999c11f05d3cc34be94c3d514f5e4a3292ab714e33524a0b4ed20720a"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_nanopb.xcframework.zip",
+      checksum: "562c37a9888a9ca6a82ebc9e81b21fd025ef4245439433797cb0dcecdc9500d4"
     ),
     .binaryTarget(
       name: "_RecaptchaInterop",
-      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.2.0/_RecaptchaInterop.xcframework.zip",
-      checksum: "ee57128b843afe92e0857379e24893f5663be9224a2b4b47e8db4271db9bface"
+      url: "https://github.com/prnd-ios/firebase-ios-sdk-xcframeworks/releases/download/13.3.0/_RecaptchaInterop.xcframework.zip",
+      checksum: "300691e2a5250e46e26bd7427e252bf3e94b945937f5307c37eea60790d7d526"
     )
   ]
 )
